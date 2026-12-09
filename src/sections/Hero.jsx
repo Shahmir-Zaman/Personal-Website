@@ -27,7 +27,7 @@ const Hero = () => {
             onLeaveBack: () => setIsWidget(false),
         });
 
-        gsap.fromTo('.hero-text h1',
+        gsap.fromTo('.hero-text > span',
             {
                 y: 50,
                 opacity: 0

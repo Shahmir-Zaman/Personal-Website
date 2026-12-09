@@ -390,7 +390,7 @@ const AvatarWidget = ({ isWidget, onAvatarClick, isChatOpen }) => {
         }
     };
 
-    const handlePointerUp = (e) => {
+    const handlePointerUp = () => {
         if (dragListenersRef.current) {
             window.removeEventListener('pointermove', dragListenersRef.current.onMove);
             window.removeEventListener('pointerup', dragListenersRef.current.onUp);
@@ -462,7 +462,9 @@ const AvatarWidget = ({ isWidget, onAvatarClick, isChatOpen }) => {
         if (e?.currentTarget?.hasPointerCapture && e.currentTarget.hasPointerCapture(e.pointerId)) {
             try {
                 e.currentTarget.releasePointerCapture(e.pointerId);
-            } catch {}
+            } catch {
+                // Ignore if pointer capture was already released
+            }
         }
         isDragging.current = false;
         hasDragged.current = false;

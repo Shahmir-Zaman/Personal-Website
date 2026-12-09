@@ -56,10 +56,6 @@ const CLIP_FOR_STATE = {
   'Run': 'Run',
 }
 
-// A clip is only usable if it has enough keyframes to be real motion rather
-// than a two-key stub. Guards against export mistakes.
-const isUsableClip = (action) => action && action.getClip().tracks.some((t) => t.times.length > 2)
-
 export function Avatar({
   isHero,
   isWidget,

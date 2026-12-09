@@ -3,12 +3,10 @@ import { abilities, webExpCards, aiExpCards } from '../constants/index.js';
 const bio = `
 Name: Shahmir Zaman
 Title: Full-Stack Developer & AI Enthusiast
-Location: Currently based in Germany, transitioning to a programming internship in Dubai, UAE.
 `;
 
 const availability = `
 Current Status: Open to full-time roles and internships.
-Transition: Moving to Dubai soon for a programming internship.
 `;
 
 const formatSkills = () => {
@@ -32,7 +30,7 @@ const formatProjects = () => {
 };
 
 const education = `
-University: Furtwangen University (HFU), Germany
+University: Furtwangen University (HFU)
 Degree: B.Sc. International Business Information Systems
 `;
 
