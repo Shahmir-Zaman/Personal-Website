@@ -59,7 +59,7 @@ const techStackIcons = [
   },
   {
     name: 'Python & ML Engineer',
-    tools: 'Python · XGBoost · LLMs · RAG',
+    tools: 'Python · Computer Vision · LLMs · RAG',
     modelPath: '/models/python-transformed.glb',
     scale: 0.8,
     rotation: [0, 0, 0],
@@ -184,11 +184,40 @@ const workExperience = [
   }
 ];
 
+const workingPrinciples = [
+  {
+    icon: 'target',
+    title: 'Business-First Problem Solving',
+    desc: 'I start with the operational bottleneck and cost of failure, not the framework — measuring technical choices by the real-world outcome they produce.',
+  },
+  {
+    icon: 'layers',
+    title: 'End-to-End Ownership',
+    desc: 'From data pipelines and backend APIs to cloud deployment and live reliability, I build systems meant to hold up in production — not just in demos.',
+  },
+  {
+    icon: 'users',
+    title: 'Cross-Functional Communication',
+    desc: 'Comfortable bridging engineering and leadership, translating model metrics and architecture trade-offs into clear decisions stakeholders can act on.',
+  },
+];
+
 const education = {
   degree: 'B.Sc. International Business Information Systems',
   school: 'Furtwangen University (HFU)',
   location: 'Germany',
-  note: 'A degree that sits between business and computing — the reason I measure my work in outcomes, not just model scores.',
+  url: 'https://www.hs-furtwangen.de/en/',
+  logoPath: '/images/logos/hfu_logo.webp',
+  note: 'Bridges software engineering, data science, and enterprise strategy — training me to build systems around real business workflows, ROI, and measurable outcomes rather than isolated code.',
+  topics: [
+    'Software Engineering',
+    'Data Science & Machine Learning',
+    'Database Systems',
+    'Cloud & Distributed Systems',
+    'Business Process Automation (BPM)',
+    'ERP & Enterprise Architecture',
+    'IT Project Management',
+  ],
 };
 
 const socialImgs = [
@@ -213,5 +242,6 @@ export {
   webExpCards,
   aiExpCards,
   workExperience,
+  workingPrinciples,
   education,
 };

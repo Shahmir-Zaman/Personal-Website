@@ -2,6 +2,7 @@ import { useRef } from "react";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { ExternalLink } from "lucide-react";
 
 import { workExperience, education } from "../constants";
 import TitleHeader from "../components/TitleHeader";
@@ -105,15 +106,47 @@ const WorkExperience = () => {
 
           {/* A plain hairline row rather than a second glass card: the degree is
               supporting evidence for the positioning, not a peer of the role. */}
-          <div className="education-row mt-10 md:mt-12">
+          <div className="education-row relative mt-10 md:mt-12">
+            {education.logoPath && (
+              <a
+                href={education.url}
+                target="_blank"
+                rel="noreferrer"
+                aria-label={`${education.school} website`}
+                className="w-36 h-24 xl:w-36 xl:h-40 mb-4 xl:mb-0 xl:absolute xl:right-full xl:-mr-4 xl:top-[4.25rem] bg-white rounded-2xl p-4 flex items-center justify-center shrink-0 border border-white/15 shadow-lg hover:opacity-90 transition-opacity"
+              >
+                <img
+                  src={education.logoPath}
+                  alt={education.school}
+                  className="w-full h-auto max-h-full object-contain"
+                  loading="lazy"
+                />
+              </a>
+            )}
             <p className="project-kind">Education</p>
             <h3 className="font-bold text-xl md:text-2xl text-white mt-2">{education.degree}</h3>
-            <p className="text-beacon/90 text-sm md:text-base mt-1">
-              {education.school} · {education.location}
+            <p className="text-beacon/90 text-sm md:text-base mt-1 flex items-center gap-1.5 flex-wrap">
+              <a
+                href={education.url}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-1 hover:underline underline-offset-4"
+              >
+                {education.school}
+                <ExternalLink size={14} aria-hidden="true" />
+              </a>
+              <span>· {education.location}</span>
             </p>
             <p className="text-white-50/85 text-sm md:text-base leading-relaxed mt-3 max-w-[65ch]">
               {education.note}
             </p>
+            {education.topics?.length > 0 && (
+              <ul className="flex flex-wrap gap-2 mt-4" aria-label="Relevant coursework">
+                {education.topics.map((topic) => (
+                  <li key={topic} className="project-tag">{topic}</li>
+                ))}
+              </ul>
+            )}
           </div>
         </div>
       </div>

@@ -1,4 +1,4 @@
-import { abilities, webExpCards, aiExpCards } from '../constants/index.js';
+import { abilities, webExpCards, aiExpCards, education as educationData } from '../constants/index.js';
 
 const bio = `
 Name: Shahmir Zaman
@@ -30,8 +30,10 @@ const formatProjects = () => {
 };
 
 const education = `
-University: Furtwangen University (HFU)
-Degree: B.Sc. International Business Information Systems
+University: ${educationData.school}
+Degree: ${educationData.degree}
+Focus: ${educationData.note}
+Relevant Coursework: ${educationData.topics.join(', ')}
 `;
 
 const contact = `

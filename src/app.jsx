@@ -1,5 +1,6 @@
 import Hero from './sections/Hero.jsx'
 import ShowcaseSection from './sections/ShowcaseSection.jsx'
+import HowIWork from './sections/HowIWork.jsx'
 import MLCaseStudy from './sections/MLCaseStudy.jsx'
 import { Canvas } from '@react-three/fiber'
 import { View } from '@react-three/drei'
@@ -39,6 +40,7 @@ const App = () => {
                 <WorkExperience />
                 <MLCaseStudy />
                 <ShowcaseSection />
+                <HowIWork />
                 <Contact />
                 <Footer />
             </div>
